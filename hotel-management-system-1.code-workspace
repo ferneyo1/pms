@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "pms",
+			"path": "pms"
+		},
+		{
+			"name": "pms-1",
+			"path": "pms-1"
+		}
+	],
+	"settings": {}
+}
